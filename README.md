@@ -1,4 +1,4 @@
-# Naruto Storm 2 React.js Debug Viewer
+# Naruto Storm 2 Web Debug Viewer
 
 A just-for-fun **ReactJS** web app for viewing and poking around debug info from *Naruto Shippuden: Ultimate Ninja Storm 2*.
 
