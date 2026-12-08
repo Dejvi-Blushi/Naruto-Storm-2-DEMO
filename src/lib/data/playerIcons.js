@@ -1,0 +1,22 @@
+
+import icon_2nrx from "@/src/assets/stands/2nrx_icon.png"
+import icon_2ssy from "@/src/assets/stands/2ssy_icon.png"
+import icon_2nrt from "@/src/assets/stands/2nrt_icon.png"
+import icon_2ssk from "@/src/assets/stands/2ssk_icon.png"
+import icon_2ssx from "@/src/assets/stands/2ssx_icon.png"
+
+export const PLAYER_ICONS = Object.freeze({
+    char2nrx: {
+        normal: icon_2nrx,
+    },
+    char2ssy: {
+        normal: icon_2ssy
+    },
+    char2nrt: {
+        normal: icon_2nrt,
+    },
+    char2ssk: {
+        normal: icon_2ssk,
+        blackRobe: icon_2ssx,
+    },
+});

@@ -1,0 +1,26 @@
+import { ANIMATIONS } from "./animations";
+import { MODELS } from "./models";
+
+export const CHARACTERS = Object.freeze({
+    char2nrx: {
+        name: "Naruto (Sage Mode)",
+        models: MODELS.char2nrx,
+        animations: ANIMATIONS.char2nrx
+    },
+    char2ssy: {
+        name: "Sasuke (Taka)",
+        models: MODELS.char2ssy,
+        animations: ANIMATIONS.char2ssy
+    },
+    char2nrt: {
+        name: "Naruto (Shippuden)",
+        models: MODELS.char2nrt,
+        animations: ANIMATIONS.char2nrt
+    },
+
+    char2ssk: {
+        name: "Sasuke (Hebi)",
+        models: MODELS.char2ssk,
+        animations: ANIMATIONS.char2ssk
+    },
+});
