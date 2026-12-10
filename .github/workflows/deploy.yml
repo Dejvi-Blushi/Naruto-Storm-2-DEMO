@@ -31,13 +31,12 @@ jobs:
           npm install -g @gltf-transform/cli
           find dist -name "*.glb" | while read file; do
             echo "Optimizing $file..."
+            gltf-transform webp "$file" "$file" --quality 100
             gltf-transform optimize "$file" "$file" \
               --compress draco \
               --texture-compress false \
-              --no-flatten \
-              --no-join \
-              --simplify false
-            gltf-transform webp "$file" "$file" --quality 100
+              --texture-size 8192 \
+              --no-flatten --no-join --simplify false
           done
 
       - name: Deploy dist to gh-pages

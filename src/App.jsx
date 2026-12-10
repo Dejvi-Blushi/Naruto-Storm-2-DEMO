@@ -3,6 +3,7 @@ import "@/src/lib/constants/gameConfig.js";
 import {useLayoutEffect, useState, useEffect} from "react";
 import {useGameSceneStore} from "./stores/useGameSceneStore.js";
 import {useDisableControls} from "./stores/useDisableControls.js";
+import PracticeBattle from "./scenes/debugViewer/PracticeBattle.jsx";
 
 export default function App() {
   const GameScene = useGameSceneStore((state) => state.gameScene);
@@ -63,7 +64,7 @@ export default function App() {
       )}
 
       <div className="game-scene-wrapper">
-        <GameScene />
+        <PracticeBattle />
       </div>
     </>
   );

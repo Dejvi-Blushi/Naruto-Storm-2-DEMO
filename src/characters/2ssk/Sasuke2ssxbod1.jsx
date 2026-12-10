@@ -84,9 +84,7 @@ function Sasuke2ssxbod1({
           uvOffset={[0.25, 0.25]}
           uvScale={[0.5, 0.5]}
           celShade={!secondMaterials.length}
-          uvController={uvControl(
-            check2ndMaterial("2ssk00t0material2_eye_l", "2ssk00t0mesh_eye_l")
-          )}
+          uvController={uvControl(nodes["2ssk00t0mesh_eye_l"].material)}
         />
         <PeOutline id={1} />
       </skinnedMesh>
@@ -104,9 +102,7 @@ function Sasuke2ssxbod1({
           uvOffset={[0.25, 0.25]}
           uvScale={[0.5, 0.5]}
           celShade={!secondMaterials.length}
-          uvController={uvControl(
-            check2ndMaterial("2ssk00t0material2_eye_r", "2ssk00t0mesh_eye_r")
-          )}
+          uvController={uvControl(nodes["2ssk00t0mesh_eye_r"].material)}
         />
         <PeOutline id={1} />
       </skinnedMesh>

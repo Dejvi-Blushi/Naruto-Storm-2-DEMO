@@ -68,9 +68,7 @@ function Naruto2nrtbod1({
           uvOffset={[0.25, 0.25]}
           uvScale={[0.5, 0.5]}
           celShade={!secondMaterials.length}
-          uvController={uvControl(
-            check2ndMaterial("2nrt00t0material2_eye_l", "2nrt00t0mesh_eye_l")
-          )}
+          uvController={uvControl(nodes["2nrt00t0mesh_eye_l"].material)}
         />
         <PeOutline id={1} />
       </skinnedMesh>
@@ -88,9 +86,7 @@ function Naruto2nrtbod1({
           uvOffset={[0.25, 0.25]}
           uvScale={[0.5, 0.5]}
           celShade={!secondMaterials.length}
-          uvController={uvControl(
-            check2ndMaterial("2nrt00t0material2_eye_r", "2nrt00t0mesh_eye_r")
-          )}
+          uvController={uvControl(nodes["2nrt00t0mesh_eye_r"].material)}
         />
         <PeOutline id={1} />
       </skinnedMesh>
