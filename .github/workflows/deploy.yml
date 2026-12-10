@@ -26,20 +26,18 @@ jobs:
       - name: Build Vite project
         run: npm run build
 
-      - name: Optimize GLB models in dist
+      - name: Optimize all GLB files in dist
         run: |
           npm install -g @gltf-transform/cli
-          # Loops through every .glb inside dist/ (adjust path if needed)
           find dist -name "*.glb" | while read file; do
             echo "Optimizing $file..."
             gltf-transform optimize "$file" "$file" \
               --compress draco \
-              --texture-compress webp \
-              --texture-quality 100 \
-              --texture-size 8192 \
+              --texture-compress false \
               --no-flatten \
               --no-join \
               --simplify false
+            gltf-transform webp "$file" "$file" --quality 100
           done
 
       - name: Deploy dist to gh-pages
