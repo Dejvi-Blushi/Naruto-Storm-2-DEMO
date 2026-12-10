@@ -27,4 +27,9 @@ export const CHARACTERS = Object.freeze({
         models: MODELS.char2kks,
         animations: ANIMATIONS.char2kks
     },
+    char2itc: {
+        name: "Itachi",
+        models: MODELS.char2itc,
+        animations: ANIMATIONS.char2itc
+    },
 });

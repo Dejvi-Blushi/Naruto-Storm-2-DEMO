@@ -17,6 +17,10 @@ import Kakashiokkkbod1 from "@/src/characters/2kks/Kakashiokkkbod1.jsx";
 import Kakashi2kkkbod1 from "@/src/characters/2kks/Kakashi2kkkbod1.jsx";
 import Kakashidkkabod1 from "@/src/characters/2kks/Kakashidkkabod1.jsx";
 
+import Itachi2itcbod1 from "@/src/characters/2itc/Itachi2itcbod1.jsx";
+import Itachi2itxbod1 from "@/src/characters/2itc/Itachi2itxbod1.jsx";
+import Itachiditabod1 from "@/src/characters/2itc/Itachiditabod1.jsx";
+
 export const MODELS = Object.freeze({
     char2nrx: {
         normal: {
@@ -144,6 +148,24 @@ export const MODELS = Object.freeze({
             name: "Anbu",
             icon: PLAYER_ICONS.char2kks.headbandUp,
             Component: Kakashidkkabod1,
+        },
+    },
+
+    char2itc: {
+        normal: {
+            name: "Normal",
+            icon: PLAYER_ICONS.char2itc.normal,
+            Component: Itachi2itcbod1,
+        },
+        woCloak: {
+            name: "w/o Cloak",
+            icon: PLAYER_ICONS.char2itc.normal,
+            Component: Itachi2itxbod1,
+        },
+        anbu: {
+            name: "Anbu",
+            icon: PLAYER_ICONS.char2itc.normal,
+            Component: Itachiditabod1,
         },
     },
 });

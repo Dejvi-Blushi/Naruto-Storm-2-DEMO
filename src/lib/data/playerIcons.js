@@ -6,6 +6,7 @@ import icon_2ssk from "@/src/assets/stands/2ssk_icon.png"
 import icon_2ssx from "@/src/assets/stands/2ssx_icon.png"
 import icon_2kks from "@/src/assets/stands/2kks_icon.png"
 import icon_2kkv from "@/src/assets/stands/2kkv_icon.png"
+import icon_2itc from "@/src/assets/stands/2itc_icon.png"
 
 export const PLAYER_ICONS = Object.freeze({
     char2nrx: {
@@ -21,9 +22,11 @@ export const PLAYER_ICONS = Object.freeze({
         normal: icon_2ssk,
         blackRobe: icon_2ssx,
     },
-
     char2kks: {
         headbandDown: icon_2kks,
         headbandUp: icon_2kkv,
+    },
+    char2itc: {
+        normal: icon_2itc,
     },
 });

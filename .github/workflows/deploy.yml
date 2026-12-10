@@ -1,0 +1,49 @@
+name: Build, Optimize GLBs, and Deploy
+
+on:
+  push:
+    branches: [main] # Runs automatically every time you push to main
+
+permissions:
+  contents: write # Allows the action to push to gh-pages for you
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build Vite project
+        run: npm run build
+
+      - name: Optimize GLB models in dist
+        run: |
+          npm install -g @gltf-transform/cli
+          # Loops through every .glb inside dist/ (adjust path if needed)
+          find dist -name "*.glb" | while read file; do
+            echo "Optimizing $file..."
+            gltf-transform optimize "$file" "$file" \
+              --compress draco \
+              --texture-compress webp \
+              --texture-quality 100 \
+              --texture-size 8192 \
+              --no-flatten \
+              --no-join \
+              --simplify false
+          done
+
+      - name: Deploy dist to gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
