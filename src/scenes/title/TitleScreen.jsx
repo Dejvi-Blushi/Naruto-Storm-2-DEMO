@@ -40,7 +40,7 @@ import {
   menu_background
 } from "@/src/assets/index.js";
 
-import {TitleBgm} from "./TitleBGM";
+import {TitleBgm} from "./TitleBgm";
 
 const preloadPracticeBattle = [
   m_key,
