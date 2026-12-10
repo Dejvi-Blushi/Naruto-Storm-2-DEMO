@@ -1,7 +1,7 @@
 import * as THREE from "three";
 import {useEffect, useLayoutEffect, useMemo, useRef} from "react";
 import {useFrame} from "@react-three/fiber";
-import {OUTLINE_CONFIG} from "@/src/lib/constants/outlineConfig";
+import {OUTLINE_CONFIG} from "../../lib/constants/OutlineConfig";
 
 const ID_LAYER = 31;
 

@@ -1,6 +1,6 @@
 import * as THREE from "three";
 import {useEffect, useLayoutEffect, useMemo, useRef} from "react";
-import {OUTLINE_CONFIG} from "../lib/constants/outlineConfig";
+import {OUTLINE_CONFIG} from "../lib/constants/OutlineConfig";
 
 /**
  * Normal-based (inverted hull) inner lines for skinned meshes.
