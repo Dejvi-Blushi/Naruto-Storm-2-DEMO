@@ -74,4 +74,26 @@ export const ANIMATIONS = Object.freeze({
             tauntLoop: { name: "Taunt Loop", animClip: "2sskwin11", isFacialAnimDisabled: true },
         },
     },
+
+    char2kks: {
+        animPath: `${import.meta.env.BASE_URL}characters/2kks/anims/2kksbod1c.glb`,
+
+        facialAnim: "3kksnut0f",
+
+        clips: {
+            idle: { name: "Idle", animClip: "2kksnut0" },
+            idle2: { name: "Idle 2", animClip: "3kksnut0" },
+            run: { name: "Run", animClip: "2kksrun1" },
+            guard: { name: "Guard", animClip: "2kksgrd0" },
+            chakraCharge: { name: "Chakra Charge", animClip: "2kksinn0" },
+            dashCharge: { name: "Dash Charge", animClip: "2kksteam_cut_wait" },
+            appreciate: { name: "Appreciate", animClip: "2kksteam_fin" },
+            taunt: { name: "Taunt", animClip: "2kkswin10", isFacialAnimDisabled: true },
+            tauntLoop: { name: "Taunt Loop", animClip: "2kkswin11", isFacialAnimDisabled: true },
+            taunt2: { name: "Taunt 2", animClip: "2kkswin20", isFacialAnimDisabled: true },
+            taunt2Loop: { name: "Taunt 2 Loop", animClip: "2kkswin21", isFacialAnimDisabled: true },
+            taunt3: { name: "Taunt 3", animClip: "3kkswin10", isFacialAnimDisabled: true },
+            taunt3Loop: { name: "Taunt 3 Loop", animClip: "3kkswin11", isFacialAnimDisabled: true },
+        },
+    },
 });

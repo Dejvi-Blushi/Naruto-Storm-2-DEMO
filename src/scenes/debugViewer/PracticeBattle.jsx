@@ -161,6 +161,7 @@ export default function PracticeBattle() {
               animation={menuState.animation.animClip}
               isFacialAnimDisabled={menuState.animation.isFacialAnimDisabled}
               hiddenMeshes={menuState.costume.hiddenMeshes ?? []}
+              secondMaterials={menuState.costume.secondMaterials ?? []}
             />
           )}
         </Suspense>

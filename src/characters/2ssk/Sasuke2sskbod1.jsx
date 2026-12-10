@@ -5,7 +5,7 @@ import {PeOutline} from "@/src/shaders/postProcessing/PeOutlines.jsx";
 import {ShaderF001} from "@/src/shaders/ShaderF001.jsx";
 import {ShaderF00A} from "@/src/shaders/ShaderF00A.jsx";
 
-import {useHideUnusedMeshes} from "@/src/hooks/useHideUnusedMeshes";
+import {useHideUnusedArmatures} from "@/src/hooks/useHideUnusedArmatures";
 import {useCharacterAnimations} from "@/src/hooks/useCharacterAnimations.js";
 import {useUvAnimation} from "@/src/hooks/useUvAnimation.jsx";
 
@@ -48,7 +48,7 @@ function Sasuke2sskbod1({
     };
   }, [actions, animation, isFacialAnimDisabled]);
 
-  useHideUnusedMeshes(group, animations, animation);
+  useHideUnusedArmatures(group, animations, animation);
 
   return (
     <group ref={group} {...props} dispose={null}>

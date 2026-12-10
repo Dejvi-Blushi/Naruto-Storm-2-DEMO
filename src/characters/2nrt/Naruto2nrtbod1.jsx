@@ -19,12 +19,16 @@ function Naruto2nrtbod1({
   animation,
   isFacialAnimDisabled,
   hiddenMeshes,
+  secondMaterials,
   ...props
 }) {
   const group = useRef();
   const {nodes} = useGLTF(MODEL);
   const animations = useCharacterAnimations(ANIMS);
   const {actions} = useAnimations(animations, group);
+
+  const check2ndMaterial = (material, mesh) =>
+    nodes[secondMaterials.includes(material) ? material : mesh].material;
 
   const {empties, uvControl} = useUvAnimation(ANIMS, animations, [
     animation,
@@ -57,10 +61,16 @@ function Naruto2nrtbod1({
         frustumCulled={false}
       >
         <ShaderF00A
-          source={nodes["2nrt00t0mesh_eye_l"].material}
+          source={check2ndMaterial(
+            "2nrt00t0material2_eye_l",
+            "2nrt00t0mesh_eye_l"
+          )}
           uvOffset={[0.25, 0.25]}
           uvScale={[0.5, 0.5]}
-          uvController={uvControl(nodes["2nrt00t0mesh_eye_l"].material)}
+          celShade={!secondMaterials.length}
+          uvController={uvControl(
+            check2ndMaterial("2nrt00t0material2_eye_l", "2nrt00t0mesh_eye_l")
+          )}
         />
         <PeOutline id={1} />
       </skinnedMesh>
@@ -71,10 +81,16 @@ function Naruto2nrtbod1({
         frustumCulled={false}
       >
         <ShaderF00A
-          source={nodes["2nrt00t0mesh_eye_r"].material}
+          source={check2ndMaterial(
+            "2nrt00t0material2_eye_r",
+            "2nrt00t0mesh_eye_r"
+          )}
           uvOffset={[0.25, 0.25]}
           uvScale={[0.5, 0.5]}
-          uvController={uvControl(nodes["2nrt00t0mesh_eye_r"].material)}
+          celShade={!secondMaterials.length}
+          uvController={uvControl(
+            check2ndMaterial("2nrt00t0material2_eye_r", "2nrt00t0mesh_eye_r")
+          )}
         />
         <PeOutline id={1} />
       </skinnedMesh>
@@ -88,15 +104,19 @@ function Naruto2nrtbod1({
         <PeOutline id={3} />
       </skinnedMesh>
 
-      <skinnedMesh
-        geometry={nodes["2nrt00t0mesh_kami2"].geometry}
-        skeleton={nodes["2nrt00t0mesh_kami2"].skeleton}
-        frustumCulled={false}
+      <group
+        name={"2nrt00t0mesh_kami2"}
         visible={!hiddenMeshes.includes("2nrt00t0mesh_kami2")}
       >
-        <ShaderF00A source={nodes["2nrt00t0mesh_kami2"].material} />
-        <PeOutline id={3} />
-      </skinnedMesh>
+        <skinnedMesh
+          geometry={nodes["2nrt00t0mesh_kami2"].geometry}
+          skeleton={nodes["2nrt00t0mesh_kami2"].skeleton}
+          frustumCulled={false}
+        >
+          <ShaderF00A source={nodes["2nrt00t0mesh_kami2"].material} />
+          <PeOutline id={3} />
+        </skinnedMesh>
+      </group>
 
       <skinnedMesh
         geometry={nodes["2nrt00t0mesh_lower_teeth"].geometry}
@@ -188,7 +208,12 @@ function Naruto2nrtbod1({
           skeleton={nodes["2nrt00t0mesh_kao_1"].skeleton}
           frustumCulled={false}
         >
-          <ShaderF00A source={nodes["2nrt00t0mesh_kao_1"].material} />
+          <ShaderF00A
+            source={check2ndMaterial(
+              "2nrt00t0material2_body",
+              "2nrt00t0mesh_kao_1"
+            )}
+          />
           <PeOutline id={1} />
         </skinnedMesh>
 
@@ -197,8 +222,14 @@ function Naruto2nrtbod1({
           skeleton={nodes["2nrt00t0mesh_kao_2"].skeleton}
           frustumCulled={false}
         >
-          <ShaderF00A source={nodes["2nrt00t0mesh_kao_2"].material} />
+          <ShaderF00A
+            source={check2ndMaterial(
+              "2nrt00t0material2_body",
+              "2nrt00t0mesh_kao_2"
+            )}
+          />
           <PeOutline id={1} />
+
           <ShaderF001 />
         </skinnedMesh>
       </group>

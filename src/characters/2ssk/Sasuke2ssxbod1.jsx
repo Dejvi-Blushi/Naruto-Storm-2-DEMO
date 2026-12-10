@@ -5,7 +5,7 @@ import {PeOutline} from "@/src/shaders/postProcessing/PeOutlines.jsx";
 import {ShaderF001} from "@/src/shaders/ShaderF001.jsx";
 import {ShaderF00A} from "@/src/shaders/ShaderF00A.jsx";
 
-import {useHideUnusedMeshes} from "@/src/hooks/useHideUnusedMeshes";
+import {useHideUnusedArmatures} from "@/src/hooks/useHideUnusedArmatures";
 import {useCharacterAnimations} from "@/src/hooks/useCharacterAnimations.js";
 import {useUvAnimation} from "@/src/hooks/useUvAnimation.jsx";
 
@@ -17,12 +17,21 @@ const ANIMS = ANIMATIONS.char2ssk.animPath;
 
 const FACIAL_ANIM = ANIMATIONS.char2ssk.facialAnim;
 
-function Sasuke2ssxbod1({animation, isFacialAnimDisabled, ...props}) {
+function Sasuke2ssxbod1({
+  animation,
+  isFacialAnimDisabled,
+  hiddenMeshes,
+  secondMaterials,
+  ...props
+}) {
   const group = useRef();
   const {nodes} = useGLTF(MODEL);
   const animations = useCharacterAnimations(ANIMS);
   const {actions} = useAnimations(animations, group);
   const {nodes: weaponNodes} = useGLTF(WEAPON);
+
+  const check2ndMaterial = (material, mesh) =>
+    nodes[secondMaterials.includes(material) ? material : mesh].material;
 
   const {empties, uvControl} = useUvAnimation(ANIMS, animations, [
     animation,
@@ -43,7 +52,7 @@ function Sasuke2ssxbod1({animation, isFacialAnimDisabled, ...props}) {
     };
   }, [actions, animation, isFacialAnimDisabled]);
 
-  useHideUnusedMeshes(group, animations, animation);
+  useHideUnusedArmatures(group, animations, animation);
 
   return (
     <group ref={group} {...props} dispose={null}>
@@ -68,11 +77,16 @@ function Sasuke2ssxbod1({animation, isFacialAnimDisabled, ...props}) {
         frustumCulled={false}
       >
         <ShaderF00A
-          source={nodes["2ssk00t0mesh_eye_l"].material}
+          source={check2ndMaterial(
+            "2ssk00t0material2_eye_l",
+            "2ssk00t0mesh_eye_l"
+          )}
           uvOffset={[0.25, 0.25]}
           uvScale={[0.5, 0.5]}
-          celShade={false}
-          uvController={uvControl(nodes["2ssk00t0mesh_eye_l"].material)}
+          celShade={!secondMaterials.length}
+          uvController={uvControl(
+            check2ndMaterial("2ssk00t0material2_eye_l", "2ssk00t0mesh_eye_l")
+          )}
         />
         <PeOutline id={1} />
       </skinnedMesh>
@@ -83,11 +97,16 @@ function Sasuke2ssxbod1({animation, isFacialAnimDisabled, ...props}) {
         frustumCulled={false}
       >
         <ShaderF00A
-          source={nodes["2ssk00t0mesh_eye_r"].material}
+          source={check2ndMaterial(
+            "2ssk00t0material2_eye_r",
+            "2ssk00t0mesh_eye_r"
+          )}
           uvOffset={[0.25, 0.25]}
           uvScale={[0.5, 0.5]}
-          celShade={false}
-          uvController={uvControl(nodes["2ssk00t0mesh_eye_r"].material)}
+          celShade={!secondMaterials.length}
+          uvController={uvControl(
+            check2ndMaterial("2ssk00t0material2_eye_r", "2ssk00t0mesh_eye_r")
+          )}
         />
         <PeOutline id={1} />
       </skinnedMesh>
@@ -149,16 +168,46 @@ function Sasuke2ssxbod1({animation, isFacialAnimDisabled, ...props}) {
           frustumCulled={false}
         >
           <ShaderF00A source={nodes["2ssk00t0mesh_body_2"].material} />
-          <PeOutline id={3} />
+          <PeOutline id={2} />
+          <ShaderF001 />
+        </skinnedMesh>
+      </group>
+
+      <group
+        name="2ssk00t0mesh_body2"
+        visible={!hiddenMeshes.includes("2ssk00t0mesh_body2")}
+      >
+        <skinnedMesh
+          geometry={nodes["2ssk00t0mesh_body2_1"].geometry}
+          skeleton={nodes["2ssk00t0mesh_body2_1"].skeleton}
+          frustumCulled={false}
+        >
+          <ShaderF00A source={nodes["2ssk00t0mesh_body2_1"].material} />
+          <PeOutline id={1} />
+          <ShaderF001 />
         </skinnedMesh>
 
         <skinnedMesh
-          geometry={nodes["2ssk00t0mesh_body_3"].geometry}
-          skeleton={nodes["2ssk00t0mesh_body_3"].skeleton}
+          geometry={nodes["2ssk00t0mesh_body2_2"].geometry}
+          skeleton={nodes["2ssk00t0mesh_body2_2"].skeleton}
           frustumCulled={false}
         >
-          <ShaderF00A source={nodes["2ssk00t0mesh_body_3"].material} />
-          <PeOutline id={2} />
+          <ShaderF00A source={nodes["2ssk00t0mesh_body2_2"].material} />
+          <PeOutline id={3} />
+        </skinnedMesh>
+      </group>
+
+      <group
+        name="2ssk00t0mesh_body3"
+        visible={!hiddenMeshes.includes("2ssk00t0mesh_body3")}
+      >
+        <skinnedMesh
+          geometry={nodes["2ssk00t0mesh_body3"].geometry}
+          skeleton={nodes["2ssk00t0mesh_body3"].skeleton}
+          frustumCulled={false}
+        >
+          <ShaderF00A source={nodes["2ssk00t0mesh_body3"].material} />
+          <PeOutline id={1} />
           <ShaderF001 />
         </skinnedMesh>
       </group>

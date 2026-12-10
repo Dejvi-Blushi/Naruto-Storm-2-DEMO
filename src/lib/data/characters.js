@@ -17,10 +17,14 @@ export const CHARACTERS = Object.freeze({
         models: MODELS.char2nrt,
         animations: ANIMATIONS.char2nrt
     },
-
     char2ssk: {
         name: "Sasuke (Hebi)",
         models: MODELS.char2ssk,
         animations: ANIMATIONS.char2ssk
+    },
+    char2kks: {
+        name: "Kakashi",
+        models: MODELS.char2kks,
+        animations: ANIMATIONS.char2kks
     },
 });

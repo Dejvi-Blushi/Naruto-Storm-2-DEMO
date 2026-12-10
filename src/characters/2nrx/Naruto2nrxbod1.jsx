@@ -14,7 +14,12 @@ const ANIMS = ANIMATIONS.char2nrx.animPath;
 
 const FACIAL_ANIM = ANIMATIONS.char2nrx.facialAnim;
 
-function Naruto2nrxbod1({animation, isFacialAnimDisabled, ...props}) {
+function Naruto2nrxbod1({
+  animation,
+  isFacialAnimDisabled,
+  hiddenMeshes,
+  ...props
+}) {
   const group = useRef();
   const {nodes} = useGLTF(MODEL);
   const animations = useCharacterAnimations(ANIMS);
@@ -64,6 +69,21 @@ function Naruto2nrxbod1({animation, isFacialAnimDisabled, ...props}) {
           frustumCulled={false}
         >
           <ShaderF00A source={nodes["2nrx00t0mesh_body_3"].material} />
+          <PeOutline id={1} />
+          <ShaderF001 />
+        </skinnedMesh>
+      </group>
+
+      <group
+        name="2nrx00t0mesh_scroll"
+        visible={!hiddenMeshes.includes("2nrx00t0mesh_scroll")}
+      >
+        <skinnedMesh
+          geometry={nodes["2nrx00t0mesh_scroll"].geometry}
+          skeleton={nodes["2nrx00t0mesh_scroll"].skeleton}
+          frustumCulled={false}
+        >
+          <ShaderF00A source={nodes["2nrx00t0mesh_scroll"].material} />
           <PeOutline id={1} />
           <ShaderF001 />
         </skinnedMesh>

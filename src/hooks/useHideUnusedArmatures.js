@@ -1,7 +1,7 @@
 import { useLayoutEffect } from "react";
 import { PropertyBinding } from "three";
 
-export function useHideUnusedMeshes(group, animations, animation) {
+export function useHideUnusedArmatures(group, animations, animation) {
     useLayoutEffect(() => {
         const clip = animations.find((a) => a.name === animation);
         if (!clip) return; // unknown clip name: hide nothing

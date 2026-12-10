@@ -1,6 +1,8 @@
 import { PLAYER_ICONS } from "@/src/lib/data/playerIcons.js"
 import Naruto2nrxbod1 from "@/src/characters/2nrx/Naruto2nrxbod1.jsx";
 import Naruto2nrzbod1 from "../../characters/2nrx/Naruto2nrzbod1.jsx";
+import Naruto2nrwbod1 from "@/src/characters/2nrx/Naruto2nrwbod1.jsx";
+import Naruto3nrzbod1 from "@/src/characters/2nrx/Naruto3nrzbod1.jsx";
 
 import Sasuke2ssybod1 from "@/src/characters/2ssy/Sasuke2ssybod1.jsx";
 
@@ -8,7 +10,12 @@ import Naruto2nrtbod1 from "@/src/characters/2nrt/Naruto2nrtbod1.jsx";
 
 import Sasuke2sskbod1 from "@/src/characters/2ssk/Sasuke2sskbod1.jsx";
 import Sasuke2ssxbod1 from "@/src/characters/2ssk/Sasuke2ssxbod1.jsx";
+import Sasuke2ssbbod1 from "@/src/characters/2ssk/Sasuke2ssbbod1.jsx";
 
+import Kakashi2kksbod1 from "@/src/characters/2kks/Kakashi2kksbod1.jsx";
+import Kakashiokkkbod1 from "@/src/characters/2kks/Kakashiokkkbod1.jsx";
+import Kakashi2kkkbod1 from "@/src/characters/2kks/Kakashi2kkkbod1.jsx";
+import Kakashidkkabod1 from "@/src/characters/2kks/Kakashidkkabod1.jsx";
 
 export const MODELS = Object.freeze({
     char2nrx: {
@@ -17,10 +24,28 @@ export const MODELS = Object.freeze({
             icon: PLAYER_ICONS.char2nrx.normal,
             Component: Naruto2nrxbod1
         },
+        woScroll: {
+            name: "w/o Scroll",
+            icon: PLAYER_ICONS.char2nrx.normal,
+            hiddenMeshes: ["2nrx00t0mesh_scroll"],
+            Component: Naruto2nrxbod1,
+
+        },
+        woCloak: {
+            name: "w/o Cloak",
+            icon: PLAYER_ICONS.char2nrx.normal,
+            Component: Naruto2nrwbod1,
+
+        },
         hokage: {
             name: "Hokage",
             icon: PLAYER_ICONS.char2nrx.normal,
             Component: Naruto2nrzbod1
+        },
+        roadToNinja: {
+            name: "Road To Ninja Hokage",
+            icon: PLAYER_ICONS.char2nrx.normal,
+            Component: Naruto3nrzbod1
         },
     },
 
@@ -37,6 +62,24 @@ export const MODELS = Object.freeze({
             name: "Normal",
             icon: PLAYER_ICONS.char2nrt.normal,
             hiddenMeshes: ["2nrt00t0mesh_kami2"],
+            Component: Naruto2nrtbod1
+        },
+        nineTailsChakra: {
+            name: "Nine Tails Chakra",
+            icon: PLAYER_ICONS.char2nrt.normal,
+            hiddenMeshes: ["2nrt00t0mesh_kami2"],
+            secondMaterials: [
+                "2nrt00t0material2_body",
+                "2nrt00t0material2_eye_l",
+                "2nrt00t0material2_eye_r"
+            ],
+            Component: Naruto2nrtbod1
+        },
+
+        woHeadband: {
+            name: "w/o Headband",
+            icon: PLAYER_ICONS.char2nrt.normal,
+            hiddenMeshes: ["2nrt00t0mesh_kami1"],
             Component: Naruto2nrtbod1
         },
     },
@@ -57,7 +100,50 @@ export const MODELS = Object.freeze({
         blackRobe: {
             name: "Black Robe",
             icon: PLAYER_ICONS.char2ssk.blackRobe,
+            hiddenMeshes: ["2ssk00t0mesh_body3"],
+            secondMaterials: ["2ssk00t0material2_eye_l", "2ssk00t0material2_eye_r"],
             Component: Sasuke2ssxbod1,
+        },
+        withBandages: {
+            name: "with Bandages",
+            icon: PLAYER_ICONS.char2ssk.blackRobe,
+            Component: Sasuke2ssbbod1,
+        },
+        woRobe: {
+            name: "w/o Robe",
+            icon: PLAYER_ICONS.char2ssk.blackRobe,
+            hiddenMeshes: ["2ssk00t0mesh_body2"],
+            Component: Sasuke2ssxbod1,
+        },
+    },
+
+    char2kks: {
+        headbandDown: {
+            name: "Headband Down",
+            icon: PLAYER_ICONS.char2kks.headbandDown,
+            hiddenMeshes: ["2kks00t0mesh_hatigane02"],
+            Component: Kakashi2kksbod1,
+        },
+        headbandUp: {
+            name: "Headband Up",
+            icon: PLAYER_ICONS.char2kks.headbandUp,
+            hiddenMeshes: ["2kks00t0mesh_hatigane01"],
+            Component: Kakashi2kksbod1,
+        },
+        kakuzuBattle: {
+            name: "Kakuzu Battle",
+            icon: PLAYER_ICONS.char2kks.headbandUp,
+            Component: Kakashiokkkbod1,
+        },
+        woHeadband: {
+            name: "w/o Headband",
+            icon: PLAYER_ICONS.char2kks.headbandUp,
+            Component: Kakashi2kkkbod1,
+        },
+        anbu: {
+            name: "Anbu",
+            icon: PLAYER_ICONS.char2kks.headbandUp,
+            Component: Kakashidkkabod1,
         },
     },
 });

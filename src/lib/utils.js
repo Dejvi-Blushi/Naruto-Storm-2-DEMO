@@ -47,3 +47,4 @@ export const getDefaultCostume = (character) =>
 
 export const getDefaultAnimation = (character) =>
     Object.values(character.animations.clips)[0];
+
