@@ -32,4 +32,9 @@ export const CHARACTERS = Object.freeze({
         models: MODELS.char2itc,
         animations: ANIMATIONS.char2itc
     },
+    char2pea: {
+        name: "Pain",
+        models: MODELS.char2pea,
+        animations: ANIMATIONS.char2pea
+    },
 });

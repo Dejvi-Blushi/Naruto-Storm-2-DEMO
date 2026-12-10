@@ -7,6 +7,7 @@ import icon_2ssx from "@/src/assets/stands/2ssx_icon.png"
 import icon_2kks from "@/src/assets/stands/2kks_icon.png"
 import icon_2kkv from "@/src/assets/stands/2kkv_icon.png"
 import icon_2itc from "@/src/assets/stands/2itc_icon.png"
+import icon_2pea from "@/src/assets/stands/2pea_icon.png"
 
 export const PLAYER_ICONS = Object.freeze({
     char2nrx: {
@@ -28,5 +29,8 @@ export const PLAYER_ICONS = Object.freeze({
     },
     char2itc: {
         normal: icon_2itc,
+    },
+    char2pea: {
+        normal: icon_2pea,
     },
 });

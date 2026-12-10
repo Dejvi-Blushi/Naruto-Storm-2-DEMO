@@ -113,4 +113,21 @@ export const ANIMATIONS = Object.freeze({
             tauntLoop: { name: "Taunt Loop", animClip: "2itcwin11", isFacialAnimDisabled: true },
         },
     },
+
+    char2pea: {
+        animPath: `${import.meta.env.BASE_URL}characters/2pea/anims/2peabod1c.glb`,
+
+        facialAnim: "2peanut0f",
+
+        clips: {
+            idle: { name: "Idle", animClip: "2peanut0" },
+            run: { name: "Run", animClip: "2pearun1" },
+            guard: { name: "Guard", animClip: "2peagrd0" },
+            chakraCharge: { name: "Chakra Charge", animClip: "2peainn0" },
+            dashCharge: { name: "Dash Charge", animClip: "2peateam_cut_wait" },
+            appreciate: { name: "Appreciate", animClip: "2peateam_fin" },
+            taunt: { name: "Taunt", animClip: "2peawin10", isFacialAnimDisabled: true },
+            tauntLoop: { name: "Taunt Loop", animClip: "2peawin11", isFacialAnimDisabled: true },
+        },
+    },
 });

@@ -21,6 +21,9 @@ import Itachi2itcbod1 from "@/src/characters/2itc/Itachi2itcbod1.jsx";
 import Itachi2itxbod1 from "@/src/characters/2itc/Itachi2itxbod1.jsx";
 import Itachiditabod1 from "@/src/characters/2itc/Itachiditabod1.jsx";
 
+import Pain2peabod1 from "@/src/characters/2pea/Pain2peabod1.jsx";
+import Paindpeabod1 from "@/src/characters/2pea/Paindpeabod1.jsx";
+
 export const MODELS = Object.freeze({
     char2nrx: {
         normal: {
@@ -166,6 +169,19 @@ export const MODELS = Object.freeze({
             name: "Anbu",
             icon: PLAYER_ICONS.char2itc.normal,
             Component: Itachiditabod1,
+        },
+    },
+
+    char2pea: {
+        normal: {
+            name: "Normal",
+            icon: PLAYER_ICONS.char2pea.normal,
+            Component: Pain2peabod1,
+        },
+        tornClothes: {
+            name: "Torn Clothes",
+            icon: PLAYER_ICONS.char2pea.normal,
+            Component: Paindpeabod1,
         },
     },
 });
