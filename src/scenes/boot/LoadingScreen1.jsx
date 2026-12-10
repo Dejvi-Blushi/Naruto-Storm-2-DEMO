@@ -1,4 +1,4 @@
-import {GAME_SCENES} from "@/src/lib/constants/GameScene";
+import {GAME_SCENES} from "@/src/lib/constants/gameScene";
 
 import LoadingScreens from "@/src/components/LoadingScreens";
 
