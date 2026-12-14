@@ -24,6 +24,9 @@ import Itachiditabod1 from "@/src/characters/2itc/Itachiditabod1.jsx";
 import Pain2peabod1 from "@/src/characters/2pea/Pain2peabod1.jsx";
 import Paindpeabod1 from "@/src/characters/2pea/Paindpeabod1.jsx";
 
+import Minato2foubod1 from "@/src/characters/2fou/Minato2foubod1.jsx";
+import Minato2folbod1 from "@/src/characters/2fou/Minato2folbod1.jsx";
+
 export const MODELS = Object.freeze({
     char2nrx: {
         normal: {
@@ -182,6 +185,26 @@ export const MODELS = Object.freeze({
             name: "Torn Clothes",
             icon: PLAYER_ICONS.char2pea.normal,
             Component: Paindpeabod1,
+        },
+    },
+
+    char2fou: {
+        hokage: {
+            name: "Hokage",
+            icon: PLAYER_ICONS.char2fou.hokage,
+            hiddenMeshes: ["2fou00t0mesh_jacket"],
+            Component: Minato2foubod1,
+        },
+        jonin: {
+            name: "Jonin",
+            icon: PLAYER_ICONS.char2fou.jonin,
+            hiddenMeshes: ["2fou00t0mesh_cape"],
+            Component: Minato2foubod1,
+        },
+        woVest: {
+            name: "w/o Vest Jacket",
+            icon: PLAYER_ICONS.char2fou.jonin,
+            Component: Minato2folbod1,
         },
     },
 });

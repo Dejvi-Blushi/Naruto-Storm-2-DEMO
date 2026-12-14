@@ -49,8 +49,9 @@ export default function PracticeMenu({menuState, setMenuState}) {
 
   useEffect(() => {
     const handleKeyLeftRight = (event) => {
-      if (event.key !== "a" && event.key !== "d") return;
-      const direction = event.key === "d" ? 1 : -1;
+      const key = event.key.toLowerCase();
+      if (key !== "a" && key !== "d") return;
+      const direction = key === "d" ? 1 : -1;
 
       setMenuLabels((prev) => {
         if (row === "character") {

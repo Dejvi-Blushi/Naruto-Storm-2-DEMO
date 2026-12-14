@@ -37,4 +37,9 @@ export const CHARACTERS = Object.freeze({
         models: MODELS.char2pea,
         animations: ANIMATIONS.char2pea
     },
+    char2fou: {
+        name: "Minato",
+        models: MODELS.char2fou,
+        animations: ANIMATIONS.char2fou
+    },
 });
