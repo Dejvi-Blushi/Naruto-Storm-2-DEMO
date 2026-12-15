@@ -10,6 +10,9 @@ import icon_2itc from "@/src/assets/stands/2itc_icon.png"
 import icon_2pea from "@/src/assets/stands/2pea_icon.png"
 import icon_2fou from "@/src/assets/stands/2fou_icon.png"
 import icon_2fox from "@/src/assets/stands/2fox_icon.png"
+import icon_2mdr from "@/src/assets/stands/2mdr_icon.png"
+import icon_2mdz from "@/src/assets/stands/2mdz_icon.png"
+import icon_1fir from "@/src/assets/stands/1fir_icon.png"
 
 export const PLAYER_ICONS = Object.freeze({
     char2nrx: {
@@ -35,9 +38,15 @@ export const PLAYER_ICONS = Object.freeze({
     char2pea: {
         normal: icon_2pea,
     },
-
     char2fou: {
         hokage: icon_2fou,
         jonin: icon_2fox,
+    },
+    char2mdr: {
+        normal: icon_2mdz,
+        nineTailsAttack: icon_2mdr,
+    },
+    char1fir: {
+        normal: icon_1fir,
     },
 });

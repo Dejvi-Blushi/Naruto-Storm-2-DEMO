@@ -42,4 +42,15 @@ export const CHARACTERS = Object.freeze({
         models: MODELS.char2fou,
         animations: ANIMATIONS.char2fou
     },
+    char2mdr: {
+        name: "Madara (Masked)",
+        models: MODELS.char2mdr,
+        animations: ANIMATIONS.char2mdr
+    },
+
+    char1fir: {
+        name: "Hashirama",
+        models: MODELS.char1fir,
+        animations: ANIMATIONS.char1fir
+    },
 });

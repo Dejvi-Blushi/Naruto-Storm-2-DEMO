@@ -181,6 +181,6 @@ function Minato2folbod1({animation, isFacialAnimDisabled, ...props}) {
   );
 }
 
-useGLTF.preload([MODEL]);
+useGLTF.preload([ANIMS, MODEL, WEAPON]);
 
 export default Minato2folbod1;

@@ -265,6 +265,6 @@ function Minato2foubod1({
   );
 }
 
-useGLTF.preload([MODEL]);
+useGLTF.preload([ANIMS, MODEL, WEAPON]);
 
 export default Minato2foubod1;

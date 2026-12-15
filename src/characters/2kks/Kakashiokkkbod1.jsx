@@ -17,12 +17,7 @@ const ANIMS = ANIMATIONS.char2kks.animPath;
 
 const FACIAL_ANIM = ANIMATIONS.char2kks.facialAnim;
 
-function Kakashiokkkbod1({
-  animation,
-  isFacialAnimDisabled,
-  hiddenMeshes,
-  ...props
-}) {
+function Kakashiokkkbod1({animation, isFacialAnimDisabled, ...props}) {
   const group = useRef();
   const {nodes} = useGLTF(MODEL);
   const animations = useCharacterAnimations(ANIMS);

@@ -27,6 +27,13 @@ import Paindpeabod1 from "@/src/characters/2pea/Paindpeabod1.jsx";
 import Minato2foubod1 from "@/src/characters/2fou/Minato2foubod1.jsx";
 import Minato2folbod1 from "@/src/characters/2fou/Minato2folbod1.jsx";
 
+import Madara2mdrbod1 from "@/src/characters/2mdr/Madara2mdrbod1.jsx";
+import Madara2mdzbod1 from "@/src/characters/2mdr/Madara2mdzbod1.jsx";
+import Madara2mdxbod1 from "@/src/characters/2mdr/Madara2mdxbod1.jsx";
+
+import Hashirama1firbod1 from "@/src/characters/1fir/Hashirama1firbod1.jsx";
+import Hashirama1hsmbod1 from "@/src/characters/1fir/Hashirama1hsmbod1.jsx";
+
 export const MODELS = Object.freeze({
     char2nrx: {
         normal: {
@@ -205,6 +212,51 @@ export const MODELS = Object.freeze({
             name: "w/o Vest Jacket",
             icon: PLAYER_ICONS.char2fou.jonin,
             Component: Minato2folbod1,
+        },
+    },
+
+    char2mdr: {
+        normal: {
+            name: "Normal",
+            icon: PLAYER_ICONS.char2mdr.normal,
+            Component: Madara2mdzbod1,
+        },
+        nineTailsAttackHoodOff: {
+            name: "Nine Tails Attack (Hood Off)",
+            icon: PLAYER_ICONS.char2mdr.nineTailsAttack,
+            hiddenMeshes: ["2mdr00t0mesh_hood_on"],
+            Component: Madara2mdrbod1,
+        },
+        nineTailsAttackHoodOn: {
+            name: "Nine Tails Attack (Hood On)",
+            icon: PLAYER_ICONS.char2mdr.nineTailsAttack,
+            hiddenMeshes: ["2mdr00t0mesh_hood_off"],
+            Component: Madara2mdrbod1,
+        },
+        brokenMask: {
+            name: "Broken Mask",
+            icon: PLAYER_ICONS.char2mdr.normal,
+            Component: Madara2mdxbod1,
+        },
+    },
+
+    char1fir: {
+        normal: {
+            name: "Normal",
+            icon: PLAYER_ICONS.char1fir.normal,
+            Component: Hashirama1firbod1,
+        },
+        madaraBattle: {
+            name: "Madara Battle",
+            icon: PLAYER_ICONS.char1fir.normal,
+            hiddenMeshes: ["1fir00t0mesh_kami_a", "1fir00t0mesh_wraps2"],
+            Component: Hashirama1hsmbod1,
+        },
+        warringStatesPeriod: {
+            name: "Warring States Period",
+            icon: PLAYER_ICONS.char1fir.normal,
+            hiddenMeshes: ["1fir00t0mesh_kami_b", "1fir00t0mesh_wraps1"],
+            Component: Hashirama1hsmbod1,
         },
     },
 });
