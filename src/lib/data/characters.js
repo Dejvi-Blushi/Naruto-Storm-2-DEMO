@@ -47,10 +47,19 @@ export const CHARACTERS = Object.freeze({
         models: MODELS.char2mdr,
         animations: ANIMATIONS.char2mdr
     },
-
     char1fir: {
         name: "Hashirama",
         models: MODELS.char1fir,
         animations: ANIMATIONS.char1fir
+    },
+    char1mdr: {
+        name: "Madara",
+        models: MODELS.char1mdr,
+        animations: ANIMATIONS.char1mdr
+    },
+    char2ssz: {
+        name: "Sasuke (Five Kage Summit)",
+        models: MODELS.char2ssz,
+        animations: ANIMATIONS.char2ssz
     },
 });

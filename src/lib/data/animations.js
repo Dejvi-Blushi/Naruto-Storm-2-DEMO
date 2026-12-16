@@ -185,4 +185,37 @@ export const ANIMATIONS = Object.freeze({
             taunt2Loop: { name: "Taunt 2 Loop", animClip: "1firwin21", isFacialAnimDisabled: true },
         },
     },
+
+    char1mdr: {
+        animPath: `${import.meta.env.BASE_URL}characters/1mdr/anims/1mdrbod1c.glb`,
+
+        facialAnim: "1mdrnut0f_2",
+
+        clips: {
+            idle: { name: "Idle", animClip: "1mdrnut0_2" },
+            run: { name: "Run", animClip: "1mdrrun1_2" },
+            chakraCharge: { name: "Chakra Charge", animClip: "1mdrinn0_2" },
+            dashCharge: { name: "Dash Charge", animClip: "1mdrteam_cut_wait_2" },
+            appreciate: { name: "Appreciate", animClip: "1mdrteam_fin_2" },
+            taunt: { name: "Taunt", animClip: "1mdrwin10_2", isFacialAnimDisabled: true },
+            tauntLoop: { name: "Taunt Loop", animClip: "1mdrwin11_2", isFacialAnimDisabled: true },
+        },
+    },
+
+    char2ssz: {
+        animPath: `${import.meta.env.BASE_URL}characters/2ssz/anims/2sszbod1c.glb`,
+
+        facialAnim: "2ssznut0f",
+
+        clips: {
+            idle: { name: "Idle", animClip: "2ssznut0" },
+            run: { name: "Run", animClip: "2sszrun1" },
+            guard: { name: "Guard", animClip: "2sszgrd0" },
+            chakraCharge: { name: "Chakra Charge", animClip: "2sszinn0" },
+            dashCharge: { name: "Dash Charge", animClip: "2sszteam_cut_wait" },
+            appreciate: { name: "Appreciate", animClip: "2sszteam_fin" },
+            taunt: { name: "Taunt", animClip: "2sszwin10", isFacialAnimDisabled: true },
+            tauntLoop: { name: "Taunt Loop", animClip: "2sszwin11", isFacialAnimDisabled: true },
+        },
+    },
 });

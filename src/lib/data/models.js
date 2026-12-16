@@ -34,6 +34,11 @@ import Madara2mdxbod1 from "@/src/characters/2mdr/Madara2mdxbod1.jsx";
 import Hashirama1firbod1 from "@/src/characters/1fir/Hashirama1firbod1.jsx";
 import Hashirama1hsmbod1 from "@/src/characters/1fir/Hashirama1hsmbod1.jsx";
 
+import Madara1mdrbod1 from "@/src/characters/1mdr/Madara1mdrbod1.jsx";
+import Madara1mdzbod1 from "@/src/characters/1mdr/Madara1mdzbod1.jsx";
+
+import Sasuke2sszbod1 from "@/src/characters/2ssz/Sasuke2sszbod1.jsx";
+
 export const MODELS = Object.freeze({
     char2nrx: {
         normal: {
@@ -241,22 +246,43 @@ export const MODELS = Object.freeze({
     },
 
     char1fir: {
-        normal: {
-            name: "Normal",
-            icon: PLAYER_ICONS.char1fir.normal,
-            Component: Hashirama1firbod1,
-        },
-        madaraBattle: {
-            name: "Madara Battle",
+        finalBattle: {
+            name: "Final Battle",
             icon: PLAYER_ICONS.char1fir.normal,
             hiddenMeshes: ["1fir00t0mesh_kami_a", "1fir00t0mesh_wraps2"],
             Component: Hashirama1hsmbod1,
+        },
+        withHeadband: {
+            name: "with Headband",
+            icon: PLAYER_ICONS.char1fir.normal,
+            Component: Hashirama1firbod1,
         },
         warringStatesPeriod: {
             name: "Warring States Period",
             icon: PLAYER_ICONS.char1fir.normal,
             hiddenMeshes: ["1fir00t0mesh_kami_b", "1fir00t0mesh_wraps1"],
             Component: Hashirama1hsmbod1,
+        },
+    },
+
+    char1mdr: {
+        finalBattle: {
+            name: "Final Battle",
+            icon: PLAYER_ICONS.char1mdr.normal,
+            Component: Madara1mdrbod1,
+        },
+        withHeadband: {
+            name: "with Headband",
+            icon: PLAYER_ICONS.char1mdr.normal,
+            Component: Madara1mdzbod1,
+        },
+    },
+
+    char2ssz: {
+        normal: {
+            name: "Normal",
+            icon: PLAYER_ICONS.char2ssz.normal,
+            Component: Sasuke2sszbod1,
         },
     },
 });

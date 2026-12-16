@@ -13,6 +13,8 @@ import icon_2fox from "@/src/assets/stands/2fox_icon.png"
 import icon_2mdr from "@/src/assets/stands/2mdr_icon.png"
 import icon_2mdz from "@/src/assets/stands/2mdz_icon.png"
 import icon_1fir from "@/src/assets/stands/1fir_icon.png"
+import icon_1mdr from "@/src/assets/stands/1mdr_icon.png"
+import icon_2ssz from "@/src/assets/stands/2ssz_icon.png"
 
 export const PLAYER_ICONS = Object.freeze({
     char2nrx: {
@@ -48,5 +50,11 @@ export const PLAYER_ICONS = Object.freeze({
     },
     char1fir: {
         normal: icon_1fir,
+    },
+    char1mdr: {
+        normal: icon_1mdr,
+    },
+    char2ssz: {
+        normal: icon_2ssz,
     },
 });
